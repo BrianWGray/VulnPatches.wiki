@@ -15,6 +15,10 @@ https://blog.qualys.com/laws-of-vulnerabilities/2015/01/27/the-ghost-vulnerabili
 ## StageFright ~08.05.2015
 http://blog.zimperium.com/how-to-protect-from-stagefright-vulnerability/
 
+## SadLock 04/12/2016
+### BadLock was terrible enough that I may only recognize Sadlock in it's place
+https://sadlock.org/
+
 ## ImageTragick ~04.30.2016
 https://imagetragick.com/
 
