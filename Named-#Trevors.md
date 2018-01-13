@@ -1,6 +1,6 @@
-## VulnPatches
+## TrevorPatches
 
-TODO: Witty commentary on named vulnerabilities here
+TODO: Witty commentary on named #Trevors here
 
 
 ## HeartBleed ~04.07.2014
